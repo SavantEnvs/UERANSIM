@@ -1,0 +1,9 @@
+project: savantenvs/UERANSIM
+target: fuzz_ngap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ngap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ngap
+    libfuzzer: true
+    timeout: 10
